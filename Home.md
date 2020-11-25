@@ -1,6 +1,6 @@
 # 목차
 
-- [S3 Static web hosting](Static_web_hosting.md)
+- [[Static_web_hosting]]
 
 
 ## 참고자료 링크
