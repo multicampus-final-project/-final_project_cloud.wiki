@@ -9,3 +9,4 @@
 
 - [AWS Cognito test](orea/how-to-own-user-auth-service-using-amazon-cognito/)
 
+- [AWS Cognito - Auth0 연동법](https://aws.amazon.com/ko/premiumsupport/knowledge-center/auth0-saml-cognito-user-pool/)
